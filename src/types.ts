@@ -9,3 +9,19 @@ export type Recipe ={
     cookTimeMinutes: number;
     mealType: string[];
 };
+
+export interface Product {
+  id: number;
+  title: string;
+  price: number;
+  category: string;
+  rating: number;
+  thumbnail: string;
+}
+
+export interface ProductsResponse {
+  products: Product[];
+  total: number;
+  skip: number;
+  limit: number;
+}

@@ -1,6 +1,7 @@
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 import React from "react";
 import { Link } from "expo-router";
+import Shop from './shop';
 
 
 export default function index() {
@@ -30,6 +31,9 @@ export default function index() {
       </Link>
       <Link href="/recipes" style={styles.link}>
         8.Recipe List(FlatList)
+      </Link>
+      <Link href="/shop" style={styles.link}>
+        9.Shop 
       </Link>
     </ScrollView>
   );
